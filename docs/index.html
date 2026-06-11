@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>领养电子蒜 🐱 桌面宠物</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(160deg, #fdf6ec 0%, #f7e8d5 100%);
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: #fffdf9; border-radius: 28px; max-width: 520px; width: 100%;
+    box-shadow: 0 20px 60px rgba(180, 140, 90, .25);
+    padding: 40px 36px; text-align: center;
+  }
+  img.cat { width: 230px; filter: drop-shadow(0 12px 24px rgba(0,0,0,.18)); }
+  h1 { font-size: 28px; color: #6b4f2e; margin: 18px 0 6px; }
+  p.sub { color: #a08868; font-size: 15px; line-height: 1.7; margin-bottom: 26px; }
+  .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+  a.btn {
+    display: inline-block; padding: 14px 28px; border-radius: 999px;
+    text-decoration: none; font-size: 16px; font-weight: 600;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  a.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(180,140,90,.35); }
+  .mac { background: #3d3d3d; color: #fff; }
+  .win { background: #2f7fd4; color: #fff; }
+  details {
+    text-align: left; background: #faf3e7; border-radius: 14px;
+    padding: 14px 18px; margin-top: 10px; color: #6b5840; font-size: 14px;
+  }
+  details summary { cursor: pointer; font-weight: 600; color: #8a6a3f; }
+  details p { margin: 10px 0 4px; line-height: 1.8; }
+  .foot { margin-top: 24px; font-size: 12px; color: #c4ae93; }
+</style>
+</head>
+<body>
+<div class="card">
+  <img class="cat" src="suan.png" alt="蒜">
+  <h1>领养一只电子蒜</h1>
+  <p class="sub">蒜是一只真实存在的长毛白猫。<br>
+  电子版的它会趴在你的桌面上：眼睛跟着鼠标转、<br>
+  眨眼、打呼噜般地起伏、伸懒腰、慢悠悠地摇尾巴，<br>
+  你不理它太久，它会自己睡着。</p>
+
+  <div class="btns">
+    <a class="btn mac" href="https://github.com/chenyuxinehab/suan-pet/releases/latest/download/SuanPet-Mac.zip"> 下载 Mac 版</a>
+    <a class="btn win" href="https://github.com/chenyuxinehab/suan-pet/releases/latest/download/SuanPet-Windows.zip">⊞ 下载 Windows 版</a>
+  </div>
+
+  <details>
+    <summary>Mac：提示"无法验证开发者"怎么办？</summary>
+    <p>蒜没花钱买苹果的开发者证书（一年99美元，它要吃罐头），所以第一次打开会被拦：<br>
+    <b>右键点击 SuanPet.app → 打开 → 再点「打开」</b>，以后双击就行。<br>
+    如果还不行：系统设置 → 隐私与安全性 → 拉到底部点「仍要打开」。</p>
+  </details>
+  <details>
+    <summary>Windows：提示"已保护你的电脑"怎么办？</summary>
+    <p>解压 zip，进入文件夹双击 SuanPet.exe。如果出现蓝色拦截窗口：<br>
+    点 <b>「更多信息」→「仍要运行」</b>。只需要一次。</p>
+  </details>
+  <details>
+    <summary>怎么玩？</summary>
+    <p>左键拖动搬家 · 双击让它伸懒腰 · 右键打开菜单（调大小／打盹／点击穿透／退出）。<br>
+    鼠标静止 90 秒它会睡着，动一下就醒。</p>
+  </details>
+
+  <div class="foot">蒜 · 一只猫的电子分身 · Made with Claude Code</div>
+</div>
+</body>
+</html>

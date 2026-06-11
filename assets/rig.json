@@ -1,0 +1,48 @@
+{
+  "image": "suan_loaf.png",
+  "size": [
+    1250,
+    2395
+  ],
+  "eyes": {
+    "left": {
+      "cx": 357,
+      "cy": 1217,
+      "rx": 72,
+      "ry": 57,
+      "ball": "eyeball_left.png",
+      "ball_r": 158,
+      "lid": "lid_left.png",
+      "lid_color": [
+        222,
+        214,
+        189
+      ]
+    },
+    "right": {
+      "cx": 645,
+      "cy": 1247,
+      "rx": 75,
+      "ry": 55,
+      "ball": "eyeball_right.png",
+      "ball_r": 165,
+      "lid": "lid_right.png",
+      "lid_color": [
+        215,
+        204,
+        177
+      ]
+    }
+  },
+  "tail": {
+    "vert": "tail_vert.png",
+    "asset_h": 405,
+    "asset_w": 303,
+    "axis_x": 143.91532326893727,
+    "pivot": [
+      600,
+      480
+    ],
+    "len": 1400
+  }
+}

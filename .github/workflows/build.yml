@@ -1,0 +1,50 @@
+name: 打包蒜
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyQt6 pyinstaller
+      - run: >
+          pyinstaller --noconfirm --windowed --name SuanPet
+          --icon assets/suan.icns --add-data "assets:assets"
+          --exclude-module tkinter suan_pet.py
+      - name: 签名并压缩
+        run: |
+          cd dist
+          codesign --force --deep -s - SuanPet.app
+          ditto -c -k --sequesterRsrc --keepParent SuanPet.app ../SuanPet-Mac.zip
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: SuanPet-Mac.zip
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyQt6 pyinstaller
+      - run: >
+          pyinstaller --noconfirm --windowed --name SuanPet
+          --icon assets/suan.ico --add-data "assets;assets"
+          --exclude-module tkinter suan_pet.py
+      - name: 压缩
+        run: Compress-Archive -Path dist/SuanPet -DestinationPath SuanPet-Windows.zip
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: SuanPet-Windows.zip

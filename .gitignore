@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.spec
+.DS_Store
+assets/*_raw.png
+assets/suan_main_clean.png
+assets/suan_bust.png
+assets/suan_body.png
+assets/tail.png
+assets/tail_seg*.png
